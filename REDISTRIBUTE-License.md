@@ -1,9 +1,11 @@
-# Redistribution License v1.0
+# Redistribution License v1.1
 
-**Copyright (c) `<YEAR>` `<COPYRIGHT HOLDER>`**  
-**Project: `<MOD NAME / PROJECT NAME>`**  
-**Contact: `<CONTACT>`**  
-**Original Project Page(s): `<PROJECT URL(S)>`**
+**Copyright (c) `<YEAR>` `<COPYRIGHT HOLDER>`**   
+**Project: `<MOD NAME / PROJECT NAME>`**   
+**Contact: `<CONTACT>`**   
+**Original Project Page(s): `<PROJECT URL(S)>`**   
+**Project Code License: `<OPEN SOURCE LICENSE PLACEHOLDER>`**  
+**Project Assets License: `<Asset License>`**
 
 ## 1. Definitions
 
@@ -239,6 +241,8 @@ If an Asset License expressly permits something that this Section 4.11(c) does n
 **(e) Attribution and Original Link.** For Offline Modpacks, the Original Link requirement does not apply. Attribution to the Licensor is still required unless the Licensor states otherwise.
 
 **(f) Enforcement.** Any public distribution of an Offline Modpack, any paid passing, or any passing that does not meet the conditions above is an Unauthorized ReUpload and automatically terminates Your rights under this License.
+
+*4.14 Complementary* This determination standard is intended as a good-faith community norm rather than a mandatory procedural step. In any dispute concerning whether a passing qualifies for the exception under this Section, the burden of proving that the conditions in 4.14© were met rests solely on the sender. A determination made carelessly, fraudulently, or without any reasonable basis shall not qualify as “reasonably determined” under this License. 
 
 **4.15 Server Use and Server Distribution.**
 
